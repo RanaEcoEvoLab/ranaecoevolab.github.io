@@ -1,0 +1,5 @@
+const menu=document.querySelector('.menu-button'),nav=document.querySelector('.nav');
+menu?.addEventListener('click',()=>{const active=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(active))});
+nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const search=document.querySelector('#publication-search'),year=document.querySelector('#publication-year'),status=document.querySelector('#publication-status');
+if(search){const papers=[...document.querySelectorAll('[data-publication]')]; const filter=()=>{let count=0;const q=search.value.toLowerCase().trim();papers.forEach(p=>{const visible=(!q||p.textContent.toLowerCase().includes(q))&&(!year.value||p.dataset.year===year.value)&&(!status.value||p.dataset.status===status.value);p.classList.toggle('filter-hidden',!visible);if(visible)count++});document.querySelector('#publication-count').textContent=count+(count===1?' matching entry':' matching entries');document.querySelector('#no-results').hidden=count!==0};[search,year,status].forEach(el=>el.addEventListener('input',filter));filter()}
