@@ -22,7 +22,7 @@ adapt, and persist in a changing world.
 
 ## Principal Investigator
 
-**Dr. Santosh Kumar Rana Magar**
+**Dr. Santosh Kumar Rana**
 
 Assistant Professor of Ecology and Evolutionary Biology
 
