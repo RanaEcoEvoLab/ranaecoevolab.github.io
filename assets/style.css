@@ -884,3 +884,13 @@ article {
     flex-basis:50px
   }
 }
+/* Homepage heading on a single line */
+@media (min-width: 1000px) {
+  .site-hero h1 {
+    max-width: none;
+    font-size: clamp(2rem, 4.1vw, 4rem);
+    white-space: nowrap;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+  }
+}
