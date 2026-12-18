@@ -17,7 +17,7 @@ adapt, and persist in a changing world.
 - Hybridization, introgression, and species boundaries
 - Invasion genomics and predictive invasion risk modeling
 - Plant molecular biology and gene expression
-- Biodiversity, biogeography, and conservation
+- Biodiversity, biogeography, restoration, and conservation
 - Herbarium science and hyperspectral phenotyping
 
 ## Principal Investigator
