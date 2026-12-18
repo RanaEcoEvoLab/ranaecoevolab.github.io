@@ -1,7 +1,7 @@
 
 # Rana EcoEvo Lab
 
-### Ecology | Evolutionary Biology | Plant Genomics
+### Ecology and Evolutionary Biology
 
 **Youngstown State University, Ohio, USA**
 
